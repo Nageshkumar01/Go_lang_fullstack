@@ -1,4 +1,4 @@
-🚀 Full-Stack AI Client Onboarding Platform
+##                             🚀 Full-Stack AI Client Onboarding Platform
 <div align="center">
 
 ### ⚡ Next.js 16 • Golang • PostgreSQL • n8n • OpenAI
